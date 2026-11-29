@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 フロントエンドカンファレンス名古屋 2026 の公式Webサイト。LP1枚構成の静的サイトで、GitHub Pagesでホスティング。
 
-- 本番URL: https://fec-nagoya-org.github.io/2026/
+- 本番URL: https://nagoya.fec.or.jp/2026/
 - イベント日: 2026年5月9日（土）
 - 会場: ウインクあいち
 
